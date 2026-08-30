@@ -4,12 +4,14 @@ A minimal TCP server built with Spring Boot and Spring Integration IP. It listen
 
 The matching client sample is [spring-boot-tcp-client-sample](https://github.com/zhwxp/spring-boot-tcp-client-sample).
 
+Looking for the Java 8 version? See the [`jdk8`](https://github.com/zhwxp/spring-boot-tcp-server-sample/tree/jdk8) branch, which stays on Spring Boot 2.7.18.
+
 ## Requirements
 
-* JDK 8 or later
+* JDK 17 or later
 * No Maven installation required — the bundled wrapper (`mvnw` / `mvnw.cmd`) provisions Maven 3.9.16 on first use
 
-Built with Spring Boot 2.7.18 — the last release line that supports Java 8. Spring Boot 3.x requires Java 17.
+Built with Spring Boot 3.5.16, which requires Java 17 as a minimum.
 
 ## Build
 
