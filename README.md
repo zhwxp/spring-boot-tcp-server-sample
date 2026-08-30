@@ -62,6 +62,14 @@ $read = $stream.Read($buffer, 0, $buffer.Length)
 $client.Close()
 ```
 
+## Tests
+
+```bash
+./mvnw test
+```
+
+`TcpServerIntegrationTests` starts the application on an OS-assigned port (`tcp.server.port=0`), connects with a plain socket, and asserts the reply for a single request and for two requests on the same connection — the automated equivalent of the telnet session above.
+
 ## Configuration
 
 `src/main/resources/application.properties`:
